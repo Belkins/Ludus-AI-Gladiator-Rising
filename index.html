@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ludus AI: Gladiator Rising</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@400;700&display=swap');
+      body {
+        font-family: 'Lato', sans-serif;
+        background-color: #0f0f10;
+      }
+      h1, h2, h3, h4, h5, h6, .font-roman {
+        font-family: 'Cinzel', serif;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f0f10; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #b45309; 
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #d97706; 
+      }
+      
+      .text-shadow {
+        text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+      }
+      .text-shadow-gold {
+        text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              roman: {
+                gold: '#d4af37',
+                golddim: '#8a7224',
+                red: '#800000',
+                redbright: '#a00000',
+                dark: '#0f0f10',
+                panel: '#161618',
+                border: '#333333',
+                highlight: '#2a2a2e'
+              }
+            },
+            backgroundImage: {
+              'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+              'card-gradient': 'linear-gradient(180deg, rgba(30,30,35,1) 0%, rgba(22,22,24,1) 100%)',
+            },
+            animation: {
+              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'shimmer': 'shimmer 2s linear infinite',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-roman-dark text-gray-200 overflow-hidden h-screen w-screen">
+    <div id="root"></div>
+  </body>
+</html>
